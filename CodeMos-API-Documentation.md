@@ -1,25 +1,3 @@
-
-# CodeMos API Documentation
-
-## INDEX
-- [Tip](#tip)
-- [Getting Started](#getting-started)
-- [Get Methods](#get-methods)
-  - [getVelocityX](#getvelocityx)
-  - [getVelocityY](#getvelocityy)
-  - [getAngle](#getangle)
-  - [getHeight](#getheight)
-  - [getRotationVelocity](#getrotationvelocity)
-- [Set Methods](#set-methods)
-  - [engineOn](#engineon)
-  - [engineOff](#engineoff)
-  - [rotateLeft](#rotateleft)
-  - [stopLeftRotation](#stopleftrotation)
-  - [rotateRight](#rotateright)
-  - [stopRightRotation](#stoprightrotation)
-- [Utility Methods](#utility-methods)
-- [TMI](#tmi)
-
 ## Tip
 
 1. JS ES6의 모든 문법을 사용해 CodeMos 우주선 알고리즘을 작성할 수 있습니다.
